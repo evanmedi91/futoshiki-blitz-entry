@@ -8,7 +8,7 @@
 # a row or column is placed there (hidden single).  Longest inequality
 # chains also bound every cell before the search starts.  What
 # propagation cannot settle, branching on the cell with the fewest
-# candidates (MRV) finishes; every puzzle has a unique solution.
+# candidates (MRV) finishes; every puzzle has exactly one solution.
 import os
 import sys
 
